@@ -1,0 +1,17 @@
+NADAN BHAKSHANAM | Adwaidh MT
+
+TO VIEW
+1. Extract All. Do not open files inside the ZIP preview.
+2. Open the extracted Nadan-Bhakshanam folder.
+3. Open OPEN-WEBSITE.html in Chrome or Edge.
+   No npm or sign-in is needed for this copy.
+
+TO EDIT
+Open the Nadan-Bhakshanam folder (the folder with package.json)
+in VS Code. Use Terminal > New Terminal and run:
+    npm.cmd install
+    npm.cmd run dev
+Open the Local URL shown in the terminal.
+Edit dishes, prices, and offers in src/menu.js.
+OPEN-WEBSITE.html is a snapshot; it does not auto-update.
+This is a demo. No real orders or payments are processed.
